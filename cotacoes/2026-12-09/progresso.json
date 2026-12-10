@@ -1,0 +1,27 @@
+{
+  "atualizado_utc": "2026-12-10T00:05:54+00:00",
+  "data_consulta": "2026-12-09",
+  "linhas": 40,
+  "unidades": 186,
+  "candidatos": 45,
+  "lojas": {
+    "DigiKey": {
+      "previstas": 85,
+      "consultadas": 85,
+      "com_preco_e_saldo": 62,
+      "sem_primeira_consulta": []
+    },
+    "Mouser": {
+      "previstas": 85,
+      "consultadas": 85,
+      "com_preco_e_saldo": 49,
+      "sem_primeira_consulta": []
+    },
+    "LCSC": {
+      "previstas": 85,
+      "consultadas": 85,
+      "com_preco_e_saldo": 12,
+      "sem_primeira_consulta": []
+    }
+  }
+}

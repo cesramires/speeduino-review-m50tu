@@ -5,3 +5,8 @@ __pycache__/
 .env.*
 fontes/Proesi_663121.pdf
 *.zip
+
+# Capturas públicas intermediárias; os dados de cotação consolidados ficam em cotacoes/.
+.cache-cotacao/
+
+cotacoes/*/.checkpoint.lock

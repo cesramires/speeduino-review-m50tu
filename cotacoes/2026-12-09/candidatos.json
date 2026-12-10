@@ -1,0 +1,422 @@
+[
+  {
+    "linha": 3,
+    "mpn": "T356G106K035AS",
+    "estado": "Pendente",
+    "ficha": "https://content.kemet.com/datasheets/KEM_T2043_T35X.pdf",
+    "original": "https://content.kemet.com/datasheets/KEM_T2043_T35X.pdf",
+    "motivo": "Mesma série, valor, tensão, tolerância e caixa. S e T designam acabamentos de terminal distintos. Confirmar acabamento aceito na montagem.",
+    "secao": "Tabela de valores e nota (4) sobre terminação"
+  },
+  {
+    "linha": 3,
+    "mpn": "T356G106K035AT7301",
+    "estado": "Validada",
+    "ficha": "https://content.kemet.com/datasheets/KEM_T2043_T35X.pdf",
+    "original": "https://content.kemet.com/datasheets/KEM_T2043_T35X.pdf",
+    "secao": "Ordering information, case dimensions e tape and reel",
+    "motivo": "Mesmo código T356 até o acabamento T, mesma tensão, capacitância, tolerância, caixa e passo radial de 5,08 mm. O sufixo 7301 identifica o fornecimento em fita.",
+    "fabricante": "KEMET"
+  },
+  {
+    "linha": 4,
+    "mpn": "K224K20X7RF5TH5",
+    "estado": "Validada",
+    "motivo": "220 nF, ±10%, X7R, 50 V, mesmo corpo 20 e passo de 5 mm. Mantêm-se os códigos de terminais e revestimento H5. U indica fita em caixa e T indica fita em carretel.",
+    "original": "https://www.vishay.com/docs/45171/kseries.pdf#page=2",
+    "secao": "Pág. 2, Ordering code information",
+    "ficha": "https://www.vishay.com/docs/45171/kseries.pdf#page=2"
+  },
+  {
+    "linha": 4,
+    "mpn": "K224K20X7RF53H5",
+    "estado": "Validada",
+    "ficha": "https://www.vishay.com/docs/45171/kseries.pdf",
+    "original": "https://www.vishay.com/docs/45171/kseries.pdf",
+    "secao": "Pág. 2, Ordering Code",
+    "motivo": "Mesma cerâmica X7R de 220 nF, ±10%, 50 V, corpo 20 e passo de 5 mm. O código 3 identifica a embalagem a granel da peça com terminais H5.",
+    "fabricante": "Vishay"
+  },
+  {
+    "linha": 5,
+    "mpn": "C322C104M5R5TA",
+    "estado": "Validada",
+    "ficha": "https://content.kemet.com/datasheets/KEM_C1050_GOLDMAX_X7R.pdf",
+    "original": "https://content.kemet.com/datasheets/KEM_C1050_GOLDMAX_X7R.pdf",
+    "motivo": "100 nF, ±20%, 50 V, X7R, mesmo código de caixa e terminais radiais de 5,08 mm. O sufixo 7301 designa a apresentação em fita.",
+    "secao": "Ordering Information e Ceramic Radial Tape and Reel Dimensions"
+  },
+  {
+    "linha": 6,
+    "mpn": "T356F476K006AS",
+    "estado": "Pendente",
+    "ficha": "https://content.kemet.com/datasheets/KEM_T2043_T35X.pdf",
+    "original": "https://content.kemet.com/datasheets/KEM_T2043_T35X.pdf",
+    "motivo": "Mesma série, valor, tensão, tolerância e caixa. S e T designam acabamentos de terminal distintos. Confirmar acabamento aceito na montagem e curva de ESR na saída do regulador.",
+    "secao": "Tabela de valores e nota (4) sobre terminação"
+  },
+  {
+    "linha": 6,
+    "mpn": "T356F476K006AT7301",
+    "estado": "Validada",
+    "ficha": "https://content.kemet.com/datasheets/KEM_T2043_T35X.pdf",
+    "original": "https://content.kemet.com/datasheets/KEM_T2043_T35X.pdf",
+    "secao": "Ordering information, case dimensions e tape and reel",
+    "motivo": "Mesmo código T356 até o acabamento T, mesma tensão, capacitância, tolerância, caixa e passo radial de 5,08 mm. O sufixo 7301 identifica o fornecimento em fita.",
+    "fabricante": "KEMET"
+  },
+  {
+    "linha": 7,
+    "mpn": "AR215F334K4RTR1",
+    "estado": "Validada",
+    "ficha": "https://datasheets.kyocera-avx.com/AR-Series.pdf",
+    "original": "https://datasheets.kyocera-avx.com/AR-Series.pdf",
+    "motivo": "330 nF, 50 V, ±10%, X8R, corpo AR21 e terminais R do original. TR1 indica fornecimento em fita.",
+    "secao": "How to Order"
+  },
+  {
+    "linha": 8,
+    "mpn": "C317C103K5R5TA7301",
+    "estado": "Validada",
+    "ficha": "https://content.kemet.com/datasheets/KEM_C1050_GOLDMAX_X7R.pdf",
+    "original": "https://content.kemet.com/datasheets/KEM_C1050_GOLDMAX_X7R.pdf",
+    "motivo": "10 nF, ±10%, 50 V, X7R, mesmo código de caixa e terminais radiais de 5,08 mm. O sufixo 7301 designa a apresentação em fita.",
+    "secao": "Ordering Information e Ceramic Radial Tape and Reel Dimensions"
+  },
+  {
+    "linha": 9,
+    "mpn": "C330C105M5R5TA",
+    "estado": "Pendente",
+    "ficha": "https://content.kemet.com/datasheets/KEM_C1050_GOLDMAX_X7R.pdf",
+    "original": "https://www.allelcoelec.jp/datasheets.55/c330c105m5u5ta.pdf",
+    "motivo": "X7R cobre uma faixa térmica maior que Z5U. Ambos têm 1 µF, 50 V, ±20% e passo de 5,08 mm. Confirmar capacitância efetiva sob polarização nas cinco posições.",
+    "secao": "Características elétricas e desenho mecânico"
+  },
+  {
+    "linha": 10,
+    "mpn": "SR211C102KAR",
+    "estado": "Validada",
+    "ficha": "https://datasheets.kyocera-avx.com/SR-Series.pdf",
+    "original": "https://datasheets.kyocera-avx.com/SR-Series.pdf",
+    "motivo": "1 nF, 100 V, X7R, ±10%, passo e terminais da série SR21. Sufixo vazio identifica o fornecimento a granel.",
+    "secao": "How to Order"
+  },
+  {
+    "linha": 11,
+    "mpn": "C317C472K1R5TA7301",
+    "estado": "Validada",
+    "ficha": "https://content.kemet.com/datasheets/KEM_C1050_GOLDMAX_X7R.pdf",
+    "original": "https://content.kemet.com/datasheets/KEM_C1050_GOLDMAX_X7R.pdf",
+    "motivo": "4,7 nF, ±10%, 100 V, X7R, mesmo código de caixa e terminais radiais de 5,08 mm. O sufixo 7301 designa a apresentação em fita.",
+    "secao": "Ordering Information e Ceramic Radial Tape and Reel Dimensions"
+  },
+  {
+    "linha": 13,
+    "mpn": "1N5919BRLG",
+    "estado": "Validada",
+    "ficha": "https://www.onsemi.com/pdf/datasheet/1n5913b-d.pdf",
+    "original": "https://www.onsemi.com/pdf/datasheet/1n5913b-d.pdf",
+    "motivo": "Mesmo Zener onsemi, 5,6 V, 3 W nominais e DO-41. RL diferencia a embalagem.",
+    "secao": "Device marking / ordering information e tabela elétrica"
+  },
+  {
+    "linha": 14,
+    "mpn": "1N5818-BP",
+    "estado": "Validada",
+    "ficha": "https://www.mccsemi.com/pdf/Products/1N5817-1N5819%28DO-41%29.pdf",
+    "original": "https://www.mccsemi.com/pdf/Products/1N5817-1N5819%28DO-41%29.pdf",
+    "motivo": "Mesmo 1N5818 da MCC, 30 V, 1 A e DO-41. BP a granel e TP em fita.",
+    "secao": "Págs. 1 e 4, Ordering Information"
+  },
+  {
+    "linha": 15,
+    "mpn": "WP710A10ID",
+    "estado": "Incompatível",
+    "ficha": "https://www.kingbrightusa.com/images/catalog/spec/WP710A10ID.pdf",
+    "original": "https://media.digikey.com/pdf/Data%20Sheets/Lite-On%20PDFs/LTL-42xxN.pdf",
+    "motivo": "Vermelho difuso e diâmetro de 3 mm, mas o comprimento de onda dominante é de 617 nm. A lista especifica 625 nm.",
+    "secao": "Características ópticas",
+    "fabricante": "Kingbright"
+  },
+  {
+    "linha": 16,
+    "mpn": "1N4004-BP",
+    "estado": "Validada",
+    "ficha": "https://static.datasheets.com/doc/3335474-micro-commercial-components-1n4005-tp-ds.pdf",
+    "original": "https://static.datasheets.com/doc/3335474-micro-commercial-components-1n4005-tp-ds.pdf",
+    "motivo": "Mesmo retificador MCC de 400 V, 1 A e DO-41. BP a granel e TP em fita.",
+    "secao": "Págs. 1 e 4, Ordering Information"
+  },
+  {
+    "linha": 18,
+    "mpn": "B72214S0140K101",
+    "estado": "Incompatível",
+    "ficha": "https://www.tdk-electronics.tdk.com/inf/70/db/var/SIOV_Leaded_StandarD.pdf",
+    "original": "https://industrial.panasonic.com/cdbs/www-data/pdf/AWA0000/AWA0000COL22.pdf#page=65",
+    "motivo": "Mesmo disco de 14 mm e tensão de varistor de 22 V. O S14K14 especifica 1.000 A em um pulso e 500 A em dois pulsos. O Panasonic exige 2.000 A e 1.000 A respectivamente a 8/20 µs.",
+    "secao": "StandarD, características de surto e tabela Panasonic V14",
+    "fabricante": "TDK"
+  },
+  {
+    "linha": 20,
+    "mpn": "TSW-140-07-T-S",
+    "estado": "Pendente",
+    "ficha": "https://suddendocs.samtec.com/prints/tsw-xxx-xx-xxx-x-xx-xxx-mkt.pdf",
+    "original": "https://www.ic-components.cz/files/8f/PREC040SAAN-RC.pdf",
+    "secao": "Desenhos de terminais",
+    "motivo": "1 × 40, 2,54 mm, reto e estanhado. Conferir projeção útil, seção quadrada e profundidade de encaixe com os soquetes.",
+    "fabricante": "Samtec"
+  },
+  {
+    "linha": 21,
+    "mpn": "43045-1601",
+    "estado": "Pendente",
+    "ficha": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/430/43045/430451400_sd.pdf",
+    "original": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/430/43045/430451400_sd.pdf",
+    "motivo": "16 vias Micro-Fit, 90°, mesma família. Confirmar o acabamento dos contatos com o terminal estanhado e a retenção no conector montado.",
+    "secao": "Desenho, tabela de variantes e contatos de acoplamento"
+  },
+  {
+    "linha": 22,
+    "mpn": "SSW-104-01-F-S",
+    "estado": "Pendente",
+    "ficha": "https://www.samtec.com/products/ssw-104-01-f-s",
+    "original": "https://www.samtec.com/products/ssw-104-01-t-s",
+    "motivo": "Mesmo número de contatos, série e geometria nominal. F altera o banho de contato. Confirmar o acoplamento com a barra macho estanhada.",
+    "secao": "Desenho e opções de acabamento"
+  },
+  {
+    "linha": 23,
+    "mpn": "SSW-102-01-F-S",
+    "estado": "Pendente",
+    "ficha": "https://www.samtec.com/products/ssw-102-01-f-s",
+    "original": "https://www.samtec.com/products/ssw-102-01-t-s",
+    "motivo": "Mesmo número de contatos, série e geometria nominal. F altera o banho de contato. Confirmar o acoplamento com a barra macho estanhada.",
+    "secao": "Desenho e opções de acabamento"
+  },
+  {
+    "linha": 25,
+    "mpn": "STP62NS04Z",
+    "estado": "Pendente",
+    "ficha": "https://www.st.com/resource/en/datasheet/stp62ns04z.pdf",
+    "original": "https://www.ic-components.nl/files/42/STP75NS04Z.pdf",
+    "motivo": "Ambos descontinuados. RDS(on) máximo a 10 V é maior no candidato (15 contra 11 mΩ). Faltam comprovação de acionamento, dissipação e avalanche repetitiva nas cargas reais.",
+    "secao": "Tabelas elétricas e curvas de SOA"
+  },
+  {
+    "linha": 26,
+    "mpn": "ISL9V5036P3-F085C",
+    "estado": "Pendente",
+    "ficha": "https://www.digikey.com/en/products/detail/onsemi/ISL9V5036P3-F085C/15860649",
+    "original": "https://www.onsemi.com/download/data-sheet/pdf/isl9v5036p_f085-d.PDF",
+    "secao": "Dados do original e identificação comercial da variante",
+    "motivo": "O código F085C aparece como descontinuado. A ficha do F085 não estabelece a curva de limitação e a energia repetitiva do sufixo C.",
+    "fabricante": "onsemi"
+  },
+  {
+    "linha": 27,
+    "mpn": "PN2907ATA",
+    "estado": "Pendente",
+    "ficha": "https://www.onsemi.com/download/data-sheet/pdf/pn2907a-fsc-d.pdf",
+    "original": "https://www.onsemi.com/download/data-sheet/pdf/pn2907a-fsc-d.pdf",
+    "motivo": "Mesmo transistor e TO-92. O código TA vem em fita com formação de terminais. Conferir passo e perfil do terminal contra os furos da placa.",
+    "secao": "Ordering information e desenho TO-92"
+  },
+  {
+    "linha": 28,
+    "mpn": "PN2222ATA",
+    "estado": "Pendente",
+    "ficha": "https://www.onsemi.com/pdf/datasheet/pn2222a-d.pdf",
+    "original": "https://www.onsemi.com/pdf/datasheet/pn2222a-d.pdf",
+    "motivo": "Mesmo transistor e TO-92. O código TA vem em fita com formação de terminais. Conferir passo e perfil do terminal contra os furos da placa.",
+    "secao": "Ordering information e desenho TO-92"
+  },
+  {
+    "linha": 30,
+    "mpn": "MFR-25FRF52-10K",
+    "estado": "Validada",
+    "motivo": "MFR-25, 0,25 W, ±1%, mesmo valor, TCR, corpo axial e terminais. B e R identificam embalagem a granel ou em carretel. Cotar fita cortada quando disponível.",
+    "original": "https://yageogroup.com/content/datasheet/asset/file/YAGEO-MFR_DATASHEET#page=2",
+    "secao": "Pág. 2, código de encomenda",
+    "ficha": "https://yageogroup.com/content/datasheet/asset/file/YAGEO-MFR_DATASHEET#page=2"
+  },
+  {
+    "linha": 32,
+    "mpn": "MFR-25FRF52-1K",
+    "estado": "Validada",
+    "motivo": "MFR-25, 0,25 W, ±1%, mesmo valor, TCR, corpo axial e terminais. B e R identificam embalagem a granel ou em carretel. Cotar fita cortada quando disponível.",
+    "original": "https://yageogroup.com/content/datasheet/asset/file/YAGEO-MFR_DATASHEET#page=2",
+    "secao": "Pág. 2, código de encomenda",
+    "ficha": "https://yageogroup.com/content/datasheet/asset/file/YAGEO-MFR_DATASHEET#page=2"
+  },
+  {
+    "linha": 33,
+    "mpn": "MBB02070C6800FCT00",
+    "estado": "Pendente",
+    "ficha": "https://www.vishay.com/docs/28766/mbxsma.pdf",
+    "original": "https://www.te.com/en/product-1622545-1.html",
+    "secao": "MBB0207, dimensões e carga nominal",
+    "motivo": "680 Ω, ±1%, 0,6 W e 50 ppm/°C. Conferir os limites de carga pulsada, curva térmica e dimensões contra LR1F680R.",
+    "fabricante": "Vishay"
+  },
+  {
+    "linha": 34,
+    "mpn": "MFR-25FRF52-470R",
+    "estado": "Pendente",
+    "ficha": "https://yageogroup.com/content/datasheet/asset/file/YAGEO-MFR_DATASHEET",
+    "original": "https://www.seielect.com/catalog/sei-rnf_rnfm.pdf",
+    "secao": "Electrical characteristics e revestimento",
+    "motivo": "470 Ω, ±1%, 0,25 W e montagem axial. A equivalência do revestimento retardante de chama e das especificações de sobrecarga precisa de comprovação.",
+    "fabricante": "YAGEO"
+  },
+  {
+    "linha": 35,
+    "mpn": "MFR-25FRF52-2K49",
+    "estado": "Validada",
+    "ficha": "https://yageogroup.com/content/datasheet/asset/file/YAGEO-MFR_DATASHEET#page=2",
+    "original": "https://yageogroup.com/content/datasheet/asset/file/YAGEO-MFR_DATASHEET#page=2",
+    "motivo": "MFR-25, 0,25 W, ±1%, mesmo valor, TCR, corpo axial e terminais. B e R identificam embalagem a granel ou em carretel. Cotar fita cortada quando disponível.",
+    "secao": "Pág. 2, código de encomenda"
+  },
+  {
+    "linha": 35,
+    "mpn": "RNF14FTD2K49",
+    "estado": "Pendente",
+    "ficha": "https://www.seielect.com/catalog/sei-rnf_rnfm.pdf",
+    "original": "https://yageogroup.com/content/datasheet/asset/file/YAGEO-MFR_DATASHEET#page=2",
+    "motivo": "Filme metálico axial de 2,49 kΩ, ±1%, 0,25 W. Conferir dimensões, TCR e tensão de trabalho do MPN ofertado.",
+    "secao": "RNF14, tabela elétrica e dimensões",
+    "fabricante": "Stackpole Electronics"
+  },
+  {
+    "linha": 36,
+    "mpn": "H83K9BYA",
+    "estado": "Pendente",
+    "ficha": "https://my.mouser.com/en/ProductDetail/TE-Connectivity-Holsworthy/H83K9BYA",
+    "original": "https://www.digikey.com/en/products/detail/yageo/MFP-25BRD52-3K9/2058820",
+    "secao": "Dimensões de corpo e curva térmica",
+    "motivo": "3,9 kΩ, ±0,1%, 0,25 W e 15 ppm/°C. O corpo da série H8 é maior. Conferir folga nas três posições antes de admitir o substituto.",
+    "fabricante": "TE Connectivity"
+  },
+  {
+    "linha": 37,
+    "mpn": "MFR-25FRF52-100K",
+    "estado": "Validada",
+    "ficha": "https://yageogroup.com/content/datasheet/asset/file/YAGEO-MFR_DATASHEET#page=2",
+    "original": "https://yageogroup.com/content/datasheet/asset/file/YAGEO-MFR_DATASHEET#page=2",
+    "motivo": "MFR-25, 0,25 W, ±1%, mesmo valor, TCR, corpo axial e terminais. B e R identificam embalagem a granel ou em carretel. Cotar fita cortada quando disponível.",
+    "secao": "Pág. 2, código de encomenda"
+  },
+  {
+    "linha": 38,
+    "mpn": "PR01000101500FA100",
+    "estado": "Validada",
+    "ficha": "https://www.vishay.com/docs/28729/pr010203.pdf",
+    "original": "https://www.vishay.com/docs/28729/pr010203.pdf",
+    "motivo": "Mesmo PR01 axial de 150 Ω e 1 W. A tolerância F (±1%) atende ao requisito textual. A família e o corpo são os mesmos, A100 e R500 são embalagens.",
+    "secao": "Págs. 1–3, especificações, dimensões e código"
+  },
+  {
+    "linha": 39,
+    "mpn": "MFR-25FRF52-7K5",
+    "estado": "Validada",
+    "ficha": "https://yageogroup.com/content/datasheet/asset/file/YAGEO-MFR_DATASHEET#page=2",
+    "original": "https://yageogroup.com/content/datasheet/asset/file/YAGEO-MFR_DATASHEET#page=2",
+    "motivo": "MFR-25, 0,25 W, ±1%, mesmo valor, TCR, corpo axial e terminais. B e R identificam embalagem a granel ou em carretel. Cotar fita cortada quando disponível.",
+    "secao": "Pág. 2, código de encomenda"
+  },
+  {
+    "linha": 41,
+    "mpn": "LM2940T-5.0/NOPB.B",
+    "estado": "Pendente",
+    "ficha": "https://www.ti.com/ods/sysadd/oa/symlink/lm2940-n_oa.pdf",
+    "original": "https://www.ti.com/lit/ds/symlink/lm2940-n.pdf",
+    "motivo": "O adendo lista os dois códigos em TO-220. Confirmar as qualificações e faixa térmica do sufixo .B para a aplicação.",
+    "secao": "Package Option Addendum"
+  },
+  {
+    "linha": 42,
+    "mpn": "ULN2003AN",
+    "estado": "Pendente",
+    "ficha": "https://www.ti.com/lit/ds/symlink/uln2003a.pdf",
+    "original": "https://www.st.com/resource/en/datasheet/uln2001.pdf",
+    "motivo": "DIP-16, sete canais de 50 V e até 500 mA por canal. Conferir faixa de temperatura, dissipação simultânea e queda de saturação contra o original ST.",
+    "secao": "Recommended operating conditions, thermal information",
+    "fabricante": "Texas Instruments"
+  },
+  {
+    "linha": 43,
+    "mpn": "MPXH6115A6T1",
+    "estado": "Validada",
+    "ficha": "https://www.st.com/resource/en/datasheet/mpxa6115a6.pdf",
+    "original": "https://www.st.com/resource/en/datasheet/mpxa6115a6.pdf",
+    "motivo": "Mesmo sensor absoluto de 15–115 kPa, curva, pinos e caixa sem bocal. U e T1 diferenciam tubo e fita.",
+    "secao": "Tabela Ordering information e Pinout"
+  },
+  {
+    "linha": 44,
+    "mpn": "MPXH6400AC6T1",
+    "estado": "Validada",
+    "ficha": "https://static.datasheets.com/doc/20032685-nxp-mpxh6400ac6u-ds.pdf",
+    "original": "https://static.datasheets.com/doc/20032685-nxp-mpxh6400ac6u-ds.pdf",
+    "motivo": "Mesmo MAP absoluto de 20–400 kPa, curva, pinagem e caixa com bocal 98ARH99089A. A variante T1 é fornecida em fita.",
+    "secao": "Pág. 1, Ordering information"
+  },
+  {
+    "linha": 45,
+    "mpn": "TC4424AVPA",
+    "estado": "Pendente",
+    "ficha": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/21998b.pdf",
+    "original": "https://ww1.microchip.com/downloads/cn/DeviceDoc/cn011759.pdf",
+    "motivo": "Duplo não inversor, 3 A, DIP-8. Confirmar limiares de entrada, temporização e corrente eficaz na carga real do estágio de ignição.",
+    "secao": "Electrical characteristics e pin diagrams"
+  },
+  {
+    "linha": 45,
+    "mpn": "TC4424VPA",
+    "estado": "Validada",
+    "ficha": "https://ww1.microchip.com/downloads/cn/DeviceDoc/cn011759.pdf",
+    "original": "https://ww1.microchip.com/downloads/cn/DeviceDoc/cn011759.pdf",
+    "secao": "Product identification system e pin diagrams",
+    "motivo": "Mesmo TC4424 duplo não inversor, 3 A e encapsulamento PA de 8 pinos. A faixa V (−40 a +125 °C) cobre a faixa E (−40 a +85 °C).",
+    "fabricante": "Microchip"
+  },
+  {
+    "linha": 46,
+    "mpn": "SP720AP",
+    "estado": "Pendente",
+    "ficha": "https://www.littelfuse.com/assetdocs/tvs-diode-array-spa-sp720-lead-free-green-series-datasheet?assetguid=896D88E9-741A-414F-9903-10B8A882A1E1",
+    "original": "https://www.littelfuse.com/assetdocs/tvs-diode-array-spa-sp720-lead-free-green-series-datasheet?assetguid=896D88E9-741A-414F-9903-10B8A882A1E1",
+    "secao": "Ordering information e nota sobre marcação",
+    "motivo": "SP720AP também pode ser a marcação de uma unidade SP720APP. Exigir identificação de pedido, terminação e rastreabilidade da peça oferecida.",
+    "fabricante": "Littelfuse"
+  },
+  {
+    "linha": 47,
+    "mpn": "VNLD5090-E",
+    "estado": "Validada",
+    "ficha": "https://www.st.com/resource/en/datasheet/vnld5090-e.pdf",
+    "original": "https://www.st.com/resource/en/datasheet/vnld5090-e.pdf",
+    "motivo": "Mesmo acionador duplo protegido, mesma pinagem SO-8 e limites elétricos e térmicos. O código sem TR é o fornecimento em tubo.",
+    "secao": "Tabela 1, Device summary"
+  },
+  {
+    "linha": 51,
+    "mpn": "43025-1608",
+    "estado": "Pendente",
+    "ficha": "https://www.molex.com/en-us/products/part-detail/0430251608",
+    "original": "https://www.molex.com/en-us/products/part-detail/0430251600",
+    "motivo": "Carcaça polarizada de 16 vias, 2 × 8, passo de 3 mm. Confirmar compatibilidade entre resina, trava, chaveamento e terminal.",
+    "secao": "Physical specifications e desenho de montagem"
+  },
+  {
+    "linha": 52,
+    "mpn": "43030-0039",
+    "estado": "Pendente",
+    "ficha": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/430/43030/430300002_sd.pdf",
+    "original": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/430/43030/430300002_sd.pdf",
+    "secao": "Tabela de terminais, revestimento A/B e nota 10",
+    "motivo": "Mesmo terminal em tira para 18 AWG, mas com revestimento B em vez de A. Confirmar compatibilidade do banho com o pino macho estanhado.",
+    "fabricante": "Molex"
+  }
+]

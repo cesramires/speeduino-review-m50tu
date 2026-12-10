@@ -1,0 +1,109 @@
+{
+  "DigiKey": {
+    "VNLD5090TR-E": {
+      "url": "https://www.digikey.com.br/en/products/detail/stmicroelectronics/VNLD5090TR-E/4552573",
+      "fabricante": "STMicroelectronics",
+      "sku": "497-14323-1-ND",
+      "consulta": "2026-12-09",
+      "captura": "mês anterior",
+      "estoque": 0,
+      "ciclo": "Active (DigiKey e ST)",
+      "embalagem": "Fita cortada",
+      "moeda": "USD",
+      "minimo": 1,
+      "multiplo": 1,
+      "faixas": [[1, "1.65000"], [10, "1.20400"], [25, "1.09360"], [100, "0.97220"], [250, "0.91432"], [500, "0.87938"], [1000, "0.87302"]],
+      "situacao": "Estoque publicado igual a zero",
+      "nota": "A captura brasileira mais recente mostra zero. Captura de dois meses atrás com 2.001 unidades: https://www.digikey.com.br/en/products/detail/stmicroelectronics/VNLD5090TR-E/4552573?s=N4Ig7CBcoIYE5QIwA5EGYA0IYBcmZAAcBLJRAVgBZK00BfOoA"
+    },
+    "MPXH6400AC6U": {
+      "url": "https://www.digikey.com.br/en/products/detail/stmicroelectronics/MPXH6400AC6U/1168412",
+      "fabricante": "STMicroelectronics",
+      "sku": "MPXH6400AC6U-ND",
+      "consulta": "2026-12-09",
+      "captura": "3 semanas antes",
+      "estoque": 55,
+      "ciclo": "Active (DigiKey)",
+      "embalagem": "Tubo",
+      "moeda": "USD",
+      "minimo": 1,
+      "multiplo": 1,
+      "faixas": [[1, "21.80000"], [5, "19.88600"], [10, "19.17300"], [25, "18.31960"], [55, "17.65982"], [110, "17.13100"], [550, "16.06502"]],
+      "nota": "Catálogo brasileiro. Status atual com a ST e entrega ao endereço a confirmar."
+    },
+    "MPXH6400AC6T1": {
+      "url": "https://www.digikey.com.br/en/products/detail/stmicroelectronics/MPXH6400AC6T1/951828",
+      "fabricante": "STMicroelectronics",
+      "sku": "MPXH6400AC6T1CT-ND",
+      "consulta": "2026-12-09",
+      "captura": "2 meses antes",
+      "estoque": 2952,
+      "ciclo": "Active (DigiKey)",
+      "embalagem": "Fita cortada",
+      "moeda": "USD",
+      "minimo": 1,
+      "multiplo": 1,
+      "faixas": [[1, "21.21000"], [5, "19.33600"], [10, "18.63900"], [25, "17.80640"], [50, "17.23700"], [100, "16.71480"]],
+      "nota": "Catálogo brasileiro. O código CT corresponde à fita cortada, sem a tarifa de reenrolamento. Confirmar entrega ao endereço."
+    },
+    "MPXH6115A6U": {
+      "url": "https://www.digikey.com.br/pt/products/detail/stmicroelectronics/MPXH6115A6U/951821?s=N4Ig7CBcoIYE5QIwA5EGYA0IYBcmZAAcBLKANkUQAYyBWMAXwaA",
+      "fabricante": "STMicroelectronics",
+      "sku": "MPXH6115A6U-ND",
+      "consulta": "2026-12-09",
+      "captura": "mês anterior",
+      "estoque": 1735,
+      "ciclo": "NRND (ST); Ativo (DigiKey)",
+      "embalagem": "Tubo",
+      "moeda": "USD",
+      "minimo": 1,
+      "multiplo": 1,
+      "faixas": [[1, "20.57000"], [5, "18.75200"], [10, "18.07400"], [25, "17.26360"], [65, "16.51169"], [130, "16.01962"], [520, "15.15371"]],
+      "nota": "Catálogo brasileiro. A captura anterior tinha saldo zero. Confirmar no fechamento. Fonte do ciclo: https://www.st.com/en/mems-and-sensors/mpxh6115a6.html"
+    }
+  },
+  "Mouser": {
+    "1622545-1": {
+      "url": "https://www.mouser.com/en/c/passive-components/resistors/through-hole-resistors/?resistance=680+Ohms&termination+style=Axial&voltage+rating=350+V",
+      "fabricante": "TE Connectivity / Holsworthy",
+      "sku": "279-LR1F680R",
+      "mpn_ofertado": "LR1F680R",
+      "consulta": "2026-12-09",
+      "captura": "3 semanas antes",
+      "estoque": 15693,
+      "ciclo": "Active (TE)",
+      "embalagem": "Fita cortada",
+      "moeda": "USD",
+      "minimo": 1,
+      "multiplo": 1,
+      "faixas": [[1, "0.10"], [10, "0.041"], [25, "0.036"], [100, "0.034"], [250, "0.032"], [500, "0.03"], [1000, "0.029"]],
+      "nota": "MPN comercial e código interno original confirmados na mesma página da TE: https://www.te.com/en/product-1622545-1.html"
+    },
+    "MPXH6115A6U": {
+      "url": "https://www.mouser.com/en/ProductDetail/STMicroelectronics/MPXH6115A6U?qs=N2XN0KY4UWXngfBhDUtJBQ%3D%3D",
+      "fabricante": "STMicroelectronics",
+      "sku": "841-MPXH6115A6U",
+      "consulta": "2026-12-09",
+      "captura": "mês anterior",
+      "estoque": 3421,
+      "ciclo": "NRND (ST)",
+      "embalagem": "Tubo",
+      "moeda": "USD",
+      "minimo": 1,
+      "multiplo": 1,
+      "faixas": [[1, "24.16"], [5, "20.37"], [10, "18.93"], [25, "17.26"], [50, "16.85"], [100, "16.34"], [250, "15.45"], [500, "14.45"]],
+      "nota": "Página do MPN exato. O preço de US$ 20,57 nessa página refere-se ao código em fita MPXH6115A6T1."
+    },
+    "VNLD5090-E": {
+      "url": "https://www.mouser.com/en/ProductDetail/STMicroelectronics/VNLD5090-E?qs=Rlwi1sSxVL6UpCcSG6sw%252Bw%3D%3D",
+      "fabricante": "STMicroelectronics",
+      "sku": "511-VNLD5090-E",
+      "consulta": "2026-12-09",
+      "captura": "2 meses antes",
+      "ciclo": "Obsolete (Mouser)",
+      "embalagem": "Tubo",
+      "situacao": "Indisponível na região consultada",
+      "nota": "Na DigiKey, a alternativa em tubo consta com mínimo de 2.000 unidades na página do VNLD5090TR-E."
+    }
+  }
+}

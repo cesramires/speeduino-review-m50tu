@@ -2,6 +2,8 @@
 
 Pacote de transferência de contexto (08/12/2026). Não é uma exportação integral da conversa ChatGPT.
 
+A [auditoria r3 de 09/12/2026](bom/Pazi88_M50TU_Rev2.3_OEM_AC_BARO_auditoria_r3.xlsx) adota o hardware publicado por Pazi88 como referência de projeto. As [pendências](PENDENCIAS.md) registram a situação das cotações, dos substitutos e da montagem física. [Repositório do autor](https://github.com/pazi88/Speeduino-M5x-PCBs)
+
 ## Windows (PowerShell)
 1. Instale Node.js LTS em https://nodejs.org/ se ainda não tiver. Reabra o terminal.
 2. Execute `node --version` e `npm --version`.
